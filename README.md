@@ -5,7 +5,7 @@
 **Data Analyst | Building toward Data Science, AI & ML**  
 🎓 B.E. (ENTC), Savitribai Phule Pune University (2026) • 📜 Data Analytics & Data Science Certified • 📍 Pune, India
 
-[![Resume](https://img.shields.io/badge/Resume-View_PDF-FF4B4B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](resume.pdf)
+[![Resume](https://img.shields.io/badge/Resume-View_PDF-FF4B4B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](Pranav_Bhandwalkar_Resume_2026.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranavb1041/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranavb1041@gmail.com)
 
