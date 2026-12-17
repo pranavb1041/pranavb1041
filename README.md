@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Pranav Bhandwalkar 👋
 
-<!--
-**pranavb1041/pranavb1041** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.E. (ENTC), Savitribai Phule Pune University (2026)<br>
+🛠️ Python • SQL • Power BI • Excel<br>
+📍 Pune, India
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
+I turn raw data into clear business insights using SQL and Power BI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔍 Looking for: Data Analyst roles and internships
+
+## ⭐ Featured Project
+
+### [💳 Credit Card Financial & Customer Analytics Dashboard](https://github.com/pranavb1041/Credit_Card_Financial_Dashboard)
+PostgreSQL + Power BI analysis of 657K+ transactions and $55.4M revenue.
+
+[![Dashboard](https://raw.githubusercontent.com/pranavb1041/Credit_Card_Financial_Dashboard/main/transaction_report.png)](https://github.com/pranavb1041/Credit_Card_Financial_Dashboard)
+
+## 📄 Resume
+[View my resume](resume.pdf)
+
+## 📬 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/pranavb1041/)
