@@ -38,10 +38,10 @@ Alongside analytics, I have a strong interest and growing knowledge in **Data Sc
 
 | Category | Tools & Technologies |
 | :--- | :--- |
-| **Analytics & BI** | Power BI (DAX, Power Query), Tableau, Advanced Excel, Data Cleaning, Data Transformation, EDA, KPI Analysis |
-| **Programming & Data** | Python (Pandas, NumPy, Matplotlib, Seaborn), SQL (PostgreSQL, MySQL, SQLite, MS SQL Server) |
-| **AI / ML & Data Science** | Machine Learning Fundamentals, Feature Engineering, Predictive Modeling, NLP & LLM Concepts, Prompt Engineering, RAG Workflows |
-| **Data Engineering & Tools** | ETL Pipelines, Data Modeling, Data Warehousing, Query Optimization, Git, GitHub, Docker, FastAPI, Jupyter Notebook, VS Code |
+| **Analytics & BI** | Power BI (DAX, Power Query), Tableau, Advanced Excel (Pivot Tables, VLOOKUP/XLOOKUP), Data Cleaning, Data Transformation, EDA, KPI Reporting |
+| **Programming & Data** | Python (Pandas, NumPy, Matplotlib, Seaborn), SQL (MySQL, PostgreSQL, MS SQL Server, SQLite, CTEs, Window Functions, Joins) |
+| **AI / ML & Data Science** | Scikit-learn, Feature Engineering, Predictive Modeling, Statistics, NLP, LLMs, Prompting, Embeddings, RAG Workflows |
+| **Data Engineering & Tools** | ETL Pipelines, Data Modeling, Data Warehousing, Query Optimization, FastAPI, REST APIs, Docker, Git, GitHub, Jupyter Notebook, VS Code |
 
 ### ⭐ Featured Projects
 
