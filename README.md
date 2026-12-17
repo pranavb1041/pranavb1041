@@ -5,6 +5,7 @@
 **Data Analyst | Building toward Data Science, AI & ML**  
 🎓 B.E. (ENTC), Savitribai Phule Pune University (2026) • 📜 Data Analytics & Data Science Certified • 📍 Pune, India
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Live_Site-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://pranav-bhandwalkar-portfolio.netlify.app)
 [![Resume](https://img.shields.io/badge/Resume-View_PDF-FF4B4B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](Pranav_Bhandwalkar_Resume_2026.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranavb1041/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranavb1041@gmail.com)
@@ -68,11 +69,11 @@ Alongside analytics, I have a strong interest and growing knowledge in **Data Sc
   </tr>
 </table>
 
-#### 2. [📊 Customer Churn Analysis & Customer Intelligence](https://github.com/pranavb1041)
-*Built with: Python • SQL • Pandas • NumPy • SQLite • Power BI*
-- Integrated multi-table customer datasets using **SQL and Python** to build an end-to-end churn analysis and intelligence pipeline.
-- Performed thorough data cleaning, **feature engineering**, and exploratory data analysis (EDA) to identify key drivers behind customer behavior.
-- Developed **20+ business KPIs**—including **Churn Rate, Retention Rate, ARPU, and Revenue at Risk**—to generate actionable customer retention strategies.
+#### 2. [🤖 AI Document Summarizer & Q&A (RAG Application)](https://github.com/pranavb1041/AI-Document-Summarizer)
+*Built with: Python • LLMs • RAG • Vector Search • Embeddings • Prompt Engineering • NLP*
+- Built an end-to-end **Retrieval-Augmented Generation (RAG)** application to ingest, chunk, and index documents (`PDF`, `DOCX`, `TXT`, `MD`) for grounded question-answering and summarization.
+- Implemented **semantic chunking and vector retrieval** to surface relevant context passages before generating concise, source-backed LLM responses.
+- Designed modular ingestion and query pipelines to reduce hallucinations and keep answers tied directly to uploaded document content.
 
 <div align="center">
 
