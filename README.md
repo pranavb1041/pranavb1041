@@ -1,46 +1,113 @@
+<div align="center">
+
 # Hi, I'm Pranav Bhandwalkar 👋
 
-**Data Analyst | SQL • Python • Power BI • Tableau • AI/ML**  
-🎓 B.E. in Electronics & Telecommunication Engineering, Savitribai Phule Pune University (2026)  
-📜 Data Analytics & Data Science Certified (2026)  
-📍 Pune, India  
+**Data Analyst | Building toward Data Science, AI & ML**  
+🎓 B.E. (ENTC), Savitribai Phule Pune University (2026) • 📜 Data Analytics & Data Science Certified • 📍 Pune, India
+
+[![Resume](https://img.shields.io/badge/Resume-View_PDF-FF4B4B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranavb1041/)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranavb1041@gmail.com)
+
+</div>
 
 ---
 
 ### 👨‍💻 About Me
-I am a 2026 B.E. (ENTC) graduate from Dhole Patil College of Engineering (SPPU) who turns raw data into clear, actionable business insights using SQL, Python, Power BI, and Tableau. Skilled in data cleaning, EDA, KPI reporting, dashboard development, and building end-to-end ETL pipelines—with a growing focus on **AI, Machine Learning, and Large Language Models (LLMs)**.
+I am a 2026 B.E. (ENTC) graduate from Dhole Patil College of Engineering (SPPU) with a strong foundation in **Data Analytics**—experienced in turning raw data into clear, actionable business insights using SQL, Python, Power BI, and Tableau.
 
-- 🔭 **Currently looking for:** Full-time Data Analyst & Entry-Level Data Science / AI roles & internships
-- 🛠️ **Programming & Libraries:** Python (Pandas, NumPy, Matplotlib, Seaborn), SQL
-- 🗄️ **Databases & Data Engineering:** PostgreSQL, MySQL, SQLite, MS SQL Server • ETL Pipelines, Data Modeling, Data Warehousing, Query Optimization
-- 📊 **BI & Visualization:** Power BI (DAX, Power Query), Tableau, Advanced Excel
-- 🤖 **AI, ML & LLMs:** Machine Learning Fundamentals, Feature Engineering, Predictive Modeling, NLP & LLM Concepts, Prompt Engineering, RAG Workflows
-- ⚙️ **Developer Tools:** Git, GitHub, Docker, FastAPI, Jupyter Notebook, VS Code
+Alongside analytics, I have a strong interest and growing knowledge in **Data Science, Artificial Intelligence, and Machine Learning**. I enjoy learning how predictive modeling, feature engineering, and modern AI/LLM workflows help businesses move from analyzing past trends to forecasting future outcomes.
 
----
+- 🔭 **Open to:** Data Analyst, Data Scientist, and AI/ML roles & internships
+
+### 🛠️ Tech Stack & Skills
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+| Category | Tools & Technologies |
+| :--- | :--- |
+| **Analytics & BI** | Power BI (DAX, Power Query), Tableau, Advanced Excel, Data Cleaning, Data Transformation, EDA, KPI Analysis |
+| **Programming & Data** | Python (Pandas, NumPy, Matplotlib, Seaborn), SQL (PostgreSQL, MySQL, SQLite, MS SQL Server) |
+| **AI / ML & Data Science** | Machine Learning Fundamentals, Feature Engineering, Predictive Modeling, NLP & LLM Concepts, Prompt Engineering, RAG Workflows |
+| **Data Engineering & Tools** | ETL Pipelines, Data Modeling, Data Warehousing, Query Optimization, Git, GitHub, Docker, FastAPI, Jupyter Notebook, VS Code |
 
 ### ⭐ Featured Projects
 
 #### 1. [💳 Credit Card Financial & Customer Analytics Dashboard](https://github.com/pranavb1041/Credit_Card_Financial_Dashboard)
-An interactive financial analytics project built with **Power BI, SQL, DAX, and Excel**, analyzing **657K+ transactions** and **$55.4M in revenue** ($45M transaction amount, $7.9M interest) to uncover customer behavior, spending trends, and profitability KPIs.
+*Built with: Power BI • SQL • DAX • Excel*
+- Developed an end-to-end **PostgreSQL + Power BI** reporting solution analyzing **657K+ transaction records** and customer demographics.
+- Engineered custom **DAX measures** and data transformations to track key executive metrics: **$55.4M in revenue**, **$45M transaction amount**, **$7.9M interest**, and **3.19 Customer Satisfaction Score (CSS)**.
+- Uncovered actionable customer spending patterns, demographic trends, and profitability insights to support data-driven financial decisions.
 
-[![Credit Card Financial Dashboard](https://raw.githubusercontent.com/pranavb1041/Credit_Card_Financial_Dashboard/main/transaction_report.png)](https://github.com/pranavb1041/Credit_Card_Financial_Dashboard)
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <b>Transaction Report</b><br/>
+      <a href="https://github.com/pranavb1041/Credit_Card_Financial_Dashboard">
+        <img src="https://raw.githubusercontent.com/pranavb1041/Credit_Card_Financial_Dashboard/main/transaction_report.png" alt="Transaction Report" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <b>Customer Report</b><br/>
+      <a href="https://github.com/pranavb1041/Credit_Card_Financial_Dashboard">
+        <img src="https://raw.githubusercontent.com/pranavb1041/Credit_Card_Financial_Dashboard/main/customer_report.png" alt="Customer Report" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-#### 2. 📊 Customer Churn Analysis & Customer Intelligence
-An end-to-end churn analysis built using **Python, SQL, Pandas, NumPy, SQLite, and Power BI**. Integrated multi-table customer data, performed feature engineering and EDA, and developed **20+ business KPIs** (Churn Rate, Retention Rate, ARPU, Revenue at Risk) to drive customer retention strategies. *(Add your GitHub repo link here!)*
+#### 2. [📊 Customer Churn Analysis & Customer Intelligence](https://github.com/pranavb1041)
+*Built with: Python • SQL • Pandas • NumPy • SQLite • Power BI*
+- Integrated multi-table customer datasets using **SQL and Python** to build an end-to-end churn analysis and intelligence pipeline.
+- Performed thorough data cleaning, **feature engineering**, and exploratory data analysis (EDA) to identify key drivers behind customer behavior.
+- Developed **20+ business KPIs**—including **Churn Rate, Retention Rate, ARPU, and Revenue at Risk**—to generate actionable customer retention strategies.
 
-#### 3. ⚙️ GitHub Repository ETL & Analytics Pipeline
-An automated data pipeline built using **Python, FastAPI, PostgreSQL, Pandas, and Docker** to extract, transform, load, and analyze repository data efficiently. *(Add your GitHub repo link here!)*
+<div align="center">
 
----
+### 🏆 Certifications & Credentials
 
-### 📜 Certifications
-- **Data Analytics Professional Certification** (2026) — ETLHive Institute, Kharadi, Pune
-- **Data Science Professional Certification** (2026)
+<table>
+  <tr>
+    <td width="380" align="center" valign="top">
+      <b>📊 Data Analytics Professional Certification</b><br/>
+      <sub>ETLHive Institute, Kharadi, Pune • 2026</sub>
+    </td>
+    <td width="380" align="center" valign="top">
+      <b>🤖 Data Science Professional Certification</b><br/>
+      <sub>ETLHive Institute, Kharadi, Pune • 2026</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://credsverse.com/credentials/88007859-34c0-48bb-974c-cbd1d3756974?preview=1">
+        <img src="https://img.shields.io/badge/View_Credential-0A66C2?style=for-the-badge&logo=checkmarx&logoColor=white" alt="View Data Analytics Certificate" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://credsverse.com/credentials/4bc7d1a5-98a4-47e1-907e-6ed7a5f4646e?preview=1">
+        <img src="https://img.shields.io/badge/View_Credential-6C63FF?style=for-the-badge&logo=checkmarx&logoColor=white" alt="View Data Science Certificate" />
+      </a>
+    </td>
+  </tr>
+</table>
 
----
+</div>
 
-### 📬 Resume & Connect
-[![Resume](https://img.shields.io/badge/Resume-View_PDF-FF4B4B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](resume.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranavb1041/)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranavb1041@gmail.com)
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=pranavb1041&show_icons=true&hide_border=true" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranavb1041&layout=compact&hide_border=true" height="150" alt="Top Languages" />
+</p>
