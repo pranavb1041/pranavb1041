@@ -84,9 +84,9 @@ Alongside analytics, I have a strong interest and growing knowledge in **Data Sc
       </a>
     </td>
     <td width="50%" align="center">
-      <b>Grounded Q&A Answer & Retrieved Context</b><br/>
+      <b>Q&A Answer Demo</b><br/>
       <a href="https://github.com/pranavb1041/AI-Document-Summarizer">
-        <img src="https://raw.githubusercontent.com/pranavb1041/AI-Document-Summarizer/main/assets/EXACT_FILENAME_HERE.png" alt="Q&A Answer and Retrieved Context" width="100%" />
+        <img src="https://raw.githubusercontent.com/pranavb1041/AI-Document-Summarizer/main/assets/03_qa_answer_demo.png" alt="Q&A Answer Demo" width="100%" />
       </a>
     </td>
   </tr>
