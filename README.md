@@ -47,10 +47,10 @@ Alongside analytics, I have a strong interest and growing knowledge in **Data Sc
 ### ⭐ Featured Projects
 
 #### 1. [💳 Credit Card Financial & Customer Analytics Dashboard](https://github.com/pranavb1041/Credit_Card_Financial_Dashboard)
-*Built with: Power BI • SQL • DAX • Excel*
+*Built with: Power BI • SQL • PostgreSQL • DAX • Excel*
 - Developed an end-to-end **PostgreSQL + Power BI** reporting solution analyzing **657K+ transaction records** and customer demographics.
-- Engineered custom **DAX measures** and data transformations to track key executive metrics: **$55.4M in revenue**, **$45M transaction amount**, **$7.9M interest**, and **3.19 Customer Satisfaction Score (CSS)**.
-- Uncovered actionable customer spending patterns, demographic trends, and profitability insights to support data-driven financial decisions.
+- Engineered custom **DAX measures** and data transformations to track key executive metrics: **$55.4M+ total revenue**, **$45M transaction amount**, **$7.9M interest earned**, and **3.19 Customer Satisfaction Score (CSS)**.
+- Uncovered actionable customer spending patterns, card-tier performance, and demographic trends to support data-driven financial decisions.
 
 <table>
   <tr>
@@ -70,10 +70,27 @@ Alongside analytics, I have a strong interest and growing knowledge in **Data Sc
 </table>
 
 #### 2. [🤖 AI Document Summarizer & Q&A (RAG Application)](https://github.com/pranavb1041/AI-Document-Summarizer)
-*Built with: Python • LLMs • RAG • Vector Search • Embeddings • Prompt Engineering • NLP*
-- Built an end-to-end **Retrieval-Augmented Generation (RAG)** application to ingest, chunk, and index documents (`PDF`, `DOCX`, `TXT`, `MD`) for grounded question-answering and summarization.
-- Implemented **semantic chunking and vector retrieval** to surface relevant context passages before generating concise, source-backed LLM responses.
-- Designed modular ingestion and query pipelines to reduce hallucinations and keep answers tied directly to uploaded document content.
+*Built with: Python • FastAPI • FAISS • Gemini API • Streamlit • PyMuPDF • ReportLab*
+- Built an end-to-end **RAG web application** enabling users to upload, summarize, and query multi-format documents (`PDF`, `DOCX`, `TXT`) through a decoupled **FastAPI** backend and **Streamlit** interface.
+- Engineered a document processing pipeline using **PyMuPDF** and **python-docx** to extract text, split content into overlapping chunks, and store **384-dimensional local embeddings (`all-MiniLM-L6-v2`)** in **FAISS (`IndexFlatL2`)**.
+- Implemented context-aware Q&A and summarization REST endpoints retrieving top-k similar chunks to ground **Google Gemini API** responses with source transparency, alongside automated **JSON** and **PDF** exports via **ReportLab**.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <b>Document Upload & Q&A Interface</b><br/>
+      <a href="https://github.com/pranavb1041/AI-Document-Summarizer">
+        <img src="https://raw.githubusercontent.com/pranavb1041/AI-Document-Summarizer/main/assets/01_upload_and_question.png" alt="Upload and Question Interface" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <b>Grounded Q&A Answer & Retrieved Context</b><br/>
+      <a href="https://github.com/pranavb1041/AI-Document-Summarizer">
+        <img src="https://raw.githubusercontent.com/pranavb1041/AI-Document-Summarizer/main/assets/EXACT_FILENAME_HERE.png" alt="Q&A Answer and Retrieved Context" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
