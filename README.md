@@ -6,7 +6,7 @@
 🎓 B.E. (ENTC), Savitribai Phule Pune University (2026) • 📜 Data Analytics & Data Science Certified • 📍 Pune, India
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Live_Site-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://pranav-bhandwalkar-portfolio.netlify.app)
-[![Resume](https://img.shields.io/badge/Resume-View_PDF-FF4B4B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](Pranav_Bhandwalkar_Resume_2026.pdf)
+[![Resume](https://img.shields.io/badge/Resume-View_PDF-FF4B4B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://drive.google.com/file/d/1eG-jqH49AcntoT6_HYZn1JBT2GhxmmIW/view?usp=drive_link)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranavb1041/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranavb1041@gmail.com)
 
