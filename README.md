@@ -44,30 +44,31 @@ Alongside analytics, I have a strong interest and growing knowledge in **Data Sc
 | **AI / ML & Data Science** | Scikit-learn, Feature Engineering, Predictive Modeling, Statistics, NLP, LLMs, Prompting, Embeddings, RAG Workflows |
 | **Data Engineering & Tools** | ETL Pipelines, Data Modeling, Data Warehousing, Query Optimization, FastAPI, REST APIs, Docker, Git, GitHub, Jupyter Notebook, VS Code |
 
-### ⭐ Featured Projects
-
-#### 1. [💳 Credit Card Financial & Customer Analytics Dashboard](https://github.com/pranavb1041/Credit_Card_Financial_Dashboard)
-*Built with: Power BI • SQL • PostgreSQL • DAX • Excel*
-- Developed an end-to-end **PostgreSQL + Power BI** reporting solution analyzing **657K+ transaction records** and customer demographics.
-- Engineered custom **DAX measures** and data transformations to track key executive metrics: **$55.4M+ total revenue**, **$45M transaction amount**, **$7.9M interest earned**, and **3.19 Customer Satisfaction Score (CSS)**.
-- Uncovered actionable customer spending patterns, card-tier performance, and demographic trends to support data-driven financial decisions.
+### 📌 Projects Quick Navigation
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <b>Transaction Report</b><br/>
-      <a href="https://github.com/pranavb1041/Credit_Card_Financial_Dashboard">
-        <img src="https://raw.githubusercontent.com/pranavb1041/Credit_Card_Financial_Dashboard/main/transaction_report.png" alt="Transaction Report" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <b>Customer Report</b><br/>
-      <a href="https://github.com/pranavb1041/Credit_Card_Financial_Dashboard">
-        <img src="https://raw.githubusercontent.com/pranavb1041/Credit_Card_Financial_Dashboard/main/customer_report.png" alt="Customer Report" width="100%" />
-      </a>
+    <td>
+      <b>1.</b> <a href="https://github.com/pranavb1041/hybrid-log-classifier"><b>⚡ Hybrid Log Classification API</b></a> — <i>FastAPI • BERT • Logistic Regression • DBSCAN • DeepSeek R1 LLM</i><br/>
+      <b>2.</b> <a href="https://github.com/pranavb1041/AI-Document-Summarizer"><b>🤖 AI Document Summarizer & Q&A (RAG Application)</b></a> — <i>FastAPI • FAISS • Gemini API • Streamlit • PyMuPDF</i><br/>
+      <b>3.</b> <a href="https://github.com/pranavb1041/Credit_Card_Financial_Dashboard"><b>💳 Credit Card Financial & Customer Analytics Dashboard</b></a> — <i>Power BI • SQL • PostgreSQL • DAX • Excel</i>
     </td>
   </tr>
 </table>
+
+### ⭐ Featured Projects
+
+#### 1. [⚡ Hybrid Log Classification API](https://github.com/pranavb1041/hybrid-log-classifier)
+*Built with: Python • FastAPI • Sentence-Transformers (BERT) • Scikit-learn • DBSCAN • DeepSeek R1 (Groq) • Pandas*
+- Built an end-to-end **FastAPI** microservice that routes system logs through a **3-tier hybrid pipeline** (`Regex → BERT + Logistic Regression → LLM`) to minimize latency and API token costs.
+- Used **DBSCAN clustering** (`eps=0.2`, cosine distance) on embeddings to discover fixed log patterns for Tier 1 Regex (**20.7%** of logs, zero cost), and trained a **Logistic Regression** classifier on `all-MiniLM-L6-v2` embeddings (**99% test accuracy**, 571 samples) for Tier 2 (**79.0%** of logs).
+- Integrated **`deepseek-r1-distill-llama-70b`** via Groq as a Tier 3 fallback for rare/low-sample `LegacyCRM` logs (**0.3%**), **cutting LLM API usage by >99%** compared to an LLM-only pipeline.
+
+<p align="center">
+  <a href="https://github.com/pranavb1041/hybrid-log-classifier">
+    <img src="https://raw.githubusercontent.com/pranavb1041/hybrid-log-classifier/main/resources/arch.png" alt="Hybrid Log Classification Architecture" width="75%" />
+  </a>
+</p>
 
 #### 2. [🤖 AI Document Summarizer & Q&A (RAG Application)](https://github.com/pranavb1041/AI-Document-Summarizer)
 *Built with: Python • FastAPI • FAISS • Gemini API • Streamlit • PyMuPDF • ReportLab*
@@ -87,6 +88,29 @@ Alongside analytics, I have a strong interest and growing knowledge in **Data Sc
       <b>Q&A Answer Demo</b><br/>
       <a href="https://github.com/pranavb1041/AI-Document-Summarizer">
         <img src="https://raw.githubusercontent.com/pranavb1041/AI-Document-Summarizer/main/assets/03_qa_answer_demo.png" alt="Q&A Answer Demo" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+#### 3. [💳 Credit Card Financial & Customer Analytics Dashboard](https://github.com/pranavb1041/Credit_Card_Financial_Dashboard)
+*Built with: Power BI • SQL • PostgreSQL • DAX • Excel*
+- Developed an end-to-end **PostgreSQL + Power BI** reporting solution analyzing **657K+ transaction records** and customer demographics.
+- Engineered custom **DAX measures** and data transformations to track key executive metrics: **$55.4M+ total revenue**, **$45M transaction amount**, **$7.9M interest earned**, and **3.19 Customer Satisfaction Score (CSS)**.
+- Uncovered actionable customer spending patterns, card-tier performance, and demographic trends to support data-driven financial decisions.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <b>Transaction Report</b><br/>
+      <a href="https://github.com/pranavb1041/Credit_Card_Financial_Dashboard">
+        <img src="https://raw.githubusercontent.com/pranavb1041/Credit_Card_Financial_Dashboard/main/transaction_report.png" alt="Transaction Report" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <b>Customer Report</b><br/>
+      <a href="https://github.com/pranavb1041/Credit_Card_Financial_Dashboard">
+        <img src="https://raw.githubusercontent.com/pranavb1041/Credit_Card_Financial_Dashboard/main/customer_report.png" alt="Customer Report" width="100%" />
       </a>
     </td>
   </tr>
